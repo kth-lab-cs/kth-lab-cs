@@ -1,6 +1,6 @@
 ### Taeho Kim
 
-[![Typing SVG](https://demolab.com)](https://git.io)
+[[![Typing SVG](https://demolab.com)](https://git.io)](https://readme-typing-svg.demolab.com/demo/?duration=2000&color=38BDF8&lines=Electronic+Engineering+Undergraduate+;%7C+Aspiring+Information+Science+%26+Engineering+M.S.+Student+++Interested+in+AI+Transformation+%28AX%29%2C+System+Architecture%2C+and+Practical+Automation.)
 
 ---
 
