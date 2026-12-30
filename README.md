@@ -1,8 +1,6 @@
-## Hi there 👋
-
 ### Taeho Kim
-Electronic Engineering Undergraduate | Preparing for a Master's in Information Science & Engineering 
-Interested in AI Transformation (AX), System Architecture, and Practical Automation.
+
+[![Typing SVG](https://demolab.com)](https://git.io)
 
 ---
 
@@ -13,26 +11,11 @@ Interested in AI Transformation (AX), System Architecture, and Practical Automat
 
 #### Featured Project
 - **[python-ai-automation](https://github.com)**  
-  Python 기초 문법, 코딩 테스트 학습 및 AI API 자동화 실습 기록
+  Self-Optimization Agent: Python & AI API 기반 개인 데이터·학습 자동화 파이프라인
 
 #### Certifications & Languages
 - **Japanese:** JLPT N1
 - **Korean:** Native
 
 #### Contact
-- Email: `your-email@example.com`
-
-<!--
-**kth-lab-cs/kth-lab-cs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Email: `xogh6705abc@gmail.com`
