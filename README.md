@@ -1,6 +1,8 @@
 ### Taeho Kim
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&multiline=true&width=600&height=70&lines=Electronic+Engineering+Undergraduate;Aspiring+Information+Science+Master's+Student)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1500&pause=500&color=38BDF8&multiline=true&width=750&height=70&lines=Electronic+Engineering+Undergraduate;Preparing+for+a+Master's+in+Information+Science+%26+Engineering)](https://git.io/typing-svg)
+
+
 
 
 
