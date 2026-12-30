@@ -1,6 +1,7 @@
 ### Taeho Kim
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&width=600&lines=Electronic+Engineering+Undergraduate;Aspiring+Information+Science+Master's+Student;Python+%26+Generative+AI+API+Automation)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&multiline=true&width=600&height=70&lines=Electronic+Engineering+Undergraduate;Aspiring+Information+Science+Master's+Student)](https://git.io/typing-svg)
+
 
 
 ---
