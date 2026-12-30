@@ -1,12 +1,6 @@
 ### TaeHo Kim
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=1500&pause=10000&color=34D399&width=750&height=35&lines=Preparing+for+a+Master+of+Information+Science+%26+Engineering)](https://git.io/typing-svg)
 
-
-
-
-
-
-
 ---
 
 #### Tech Stack
